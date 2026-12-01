@@ -1,9 +1,9 @@
 {
   "BC落地页": {
     "case_file": "BC落地页.md",
-    "content_hash": "2249668b6f58",
+    "content_hash": "c2382e34d0b9",
     "status": "draft",
-    "updated_at": "2026-11-30T09:27:46+00:00"
+    "updated_at": "2026-12-01T17:00:34+00:00"
   },
   "Miscs": {
     "status": "ignored",
@@ -187,57 +187,57 @@
   },
   "cases": {
     "case_file": "cases.md",
-    "content_hash": "10e1ce7b1915",
+    "content_hash": "08a0489c37a5",
     "status": "draft",
-    "updated_at": "2026-11-30T09:27:46+00:00"
+    "updated_at": "2026-12-01T17:00:34+00:00"
   },
   "docs": {
     "case_file": "docs.md",
-    "content_hash": "0bc30535a7a0",
+    "content_hash": "05f50b21e1f1",
     "status": "draft",
-    "updated_at": "2026-11-30T09:27:46+00:00"
+    "updated_at": "2026-12-01T17:00:34+00:00"
   },
   "draft": {
     "case_file": "draft.md",
-    "content_hash": "04350b961343",
+    "content_hash": "0993cd5f4620",
     "status": "draft",
-    "updated_at": "2026-11-30T09:27:46+00:00"
+    "updated_at": "2026-12-01T17:00:34+00:00"
   },
   "inbox": {
     "case_file": "inbox.md",
-    "content_hash": "07e15487b127",
+    "content_hash": "e8d6705a5cc1",
     "status": "draft",
-    "updated_at": "2026-11-30T09:27:46+00:00"
+    "updated_at": "2026-12-01T17:00:34+00:00"
   },
   "published": {
     "case_file": "published.md",
-    "content_hash": "c1ee0bb4b3da",
+    "content_hash": "fa8793e51f00",
     "status": "draft",
-    "updated_at": "2026-11-30T09:27:46+00:00"
+    "updated_at": "2026-12-01T17:00:34+00:00"
   },
   "reviews": {
     "case_file": "reviews.md",
-    "content_hash": "37915b29223b",
+    "content_hash": "56eb73da6c22",
     "status": "draft",
-    "updated_at": "2026-11-30T09:27:46+00:00"
+    "updated_at": "2026-12-01T17:00:34+00:00"
   },
   "scripts": {
     "case_file": "scripts.md",
-    "content_hash": "c69651d01dbe",
+    "content_hash": "0d5ce16e412f",
     "status": "draft",
-    "updated_at": "2026-11-30T09:27:46+00:00"
+    "updated_at": "2026-12-01T17:00:34+00:00"
   },
   "state": {
     "case_file": "state.md",
-    "content_hash": "df423956e7ed",
+    "content_hash": "bc9aa5ebccb2",
     "status": "draft",
-    "updated_at": "2026-11-30T09:27:46+00:00"
+    "updated_at": "2026-12-01T17:00:34+00:00"
   },
   "templates": {
     "case_file": "templates.md",
-    "content_hash": "bdd017356a13",
+    "content_hash": "06d7b9b13e03",
     "status": "draft",
-    "updated_at": "2026-11-30T09:27:46+00:00"
+    "updated_at": "2026-12-01T17:00:34+00:00"
   },
   "躺着学数据": {
     "case_file": "躺着学数据.md",
@@ -343,9 +343,9 @@
   },
   "本地AI项目": {
     "case_file": "本地AI项目.md",
-    "content_hash": "a3548c789ea3",
+    "content_hash": "aac310d28aab",
     "status": "draft",
-    "updated_at": "2026-11-30T09:27:46+00:00"
+    "updated_at": "2026-12-01T17:00:34+00:00"
   },
   "本地AI项目/2024出国留学考试报告": {
     "case_file": "本地AI项目-2024出国留学考试报告.md",
@@ -361,8 +361,8 @@
   },
   "本地AI项目/ieltsbuddy-content/content": {
     "case_file": "本地AI项目-ieltsbuddy-content-content.md",
-    "content_hash": "eb94ede5f9ae",
+    "content_hash": "9d957354f898",
     "status": "draft",
-    "updated_at": "2026-11-30T09:27:46+00:00"
+    "updated_at": "2026-12-01T17:00:34+00:00"
   }
 }
