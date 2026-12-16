@@ -12,10 +12,10 @@
 
 ### 近期产出
 
+- daily repo scan 2026-12-15
 - daily repo scan 2026-12-14
 - daily repo scan 2026-12-13
 - daily repo scan 2026-12-12
-- daily repo scan 2026-12-11
 
 ## 工作方式对比
 
@@ -41,14 +41,14 @@
 ## 仓库活跃信号
 
 - 近 90 天 **89** 次提交
-- 最近提交：2026-12-14
+- 最近提交：2026-12-15
 - 近期改动方向：
+  - chore(portfolio): daily repo scan 2026-12-15
   - chore(portfolio): daily repo scan 2026-12-14
   - chore(portfolio): daily repo scan 2026-12-13
   - chore(portfolio): daily repo scan 2026-12-12
-  - chore(portfolio): daily repo scan 2026-12-11
 - 主要产出类型：配置/数据 30 个
 
 ---
 
-*本卡由 Cursor 案例库自动整理 · 状态：draft · 文档来源：无 · 生成于 2026-12-15*
+*本卡由 Cursor 案例库自动整理 · 状态：draft · 文档来源：无 · 生成于 2026-12-16*
